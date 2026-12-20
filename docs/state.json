@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:28:39.691Z",
+  "updated_at": "2026-12-20T22:42:50.248Z",
   "watches": {
     "natcash-api": {
       "id": "natcash-api",
@@ -10,7 +10,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucune page officielle, documentation ou annonce concernant une API publique pour Natcash/Unibank n'a été trouvée dans les résultats fournis, il n'existe donc aucune preuve concrète de disponibilité.",
-      "last_checked": "2026-12-20T19:28:06.164Z",
+      "last_checked": "2026-12-20T22:42:16.815Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -22,8 +22,8 @@
       "confidence": 0.95,
       "evidence_url": null,
       "quote": null,
-      "summary": "Aucun portail ou annonce officielle récente ne permet de confirmer l'existence d'une demande de visa en ligne ou d'un e‑visa pour les Haïtiens sur le site du ministère dominicain des Affaires étrangères.",
-      "last_checked": "2026-12-20T19:28:11.982Z",
+      "summary": "Aucun portail ou annonce officielle de visa en ligne/e‑visa pour les Haïtiens n’apparaît sur le site du ministère dominicain des Affaires étrangères ni dans les sources fournies, il n’y a donc aucune preuve concrète disponible.",
+      "last_checked": "2026-12-20T22:42:22.683Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -35,8 +35,8 @@
       "confidence": 0.98,
       "evidence_url": null,
       "quote": null,
-      "summary": "Aucun résultat de recherche ni extrait officiel ne mentionne une nouvelle opportunité de visa pour les citoyens haïtiens avec une date d'application précise ; aucune information officielle disponible.",
-      "last_checked": "2026-12-20T19:28:32.452Z",
+      "summary": "Aucun résultat de recherche ni extrait officiel ne mentionne une nouvelle opportunité de visa pour les citoyens haïtiens avec une date d'application précise, il n'existe donc aucune preuve concrète d'une telle annonce officielle.",
+      "last_checked": "2026-12-20T22:42:43.122Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -49,7 +49,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucune source officielle ou récente ne confirme l'existence de vols directs ou avec escales entre Haïti et le Brésil.",
-      "last_checked": "2026-12-20T19:28:39.691Z",
+      "last_checked": "2026-12-20T22:42:50.248Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     }
