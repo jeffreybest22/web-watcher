@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:45:04.287Z",
+  "updated_at": "2026-12-29T23:10:37.140Z",
   "watches": {
     "natcash-api": {
       "id": "natcash-api",
@@ -10,7 +10,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucune page officielle, documentation ou annonce d'API publique pour Natcash/Unibank n'a été trouvée dans les résultats fournis, il n'existe donc aucune preuve concrète d'une telle disponibilité.",
-      "last_checked": "2026-12-29T17:44:31.123Z",
+      "last_checked": "2026-12-29T23:10:03.825Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -23,7 +23,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucun portail ou annonce officielle de visa en ligne/e‑visa pour les Haïtiens n’est présent sur le site du ministère dominicain des Affaires étrangères, et aucune source fiable ne le mentionne.",
-      "last_checked": "2026-12-29T17:44:36.795Z",
+      "last_checked": "2026-12-29T23:10:09.597Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -36,7 +36,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucun résultat de recherche ni extrait officiel ne mentionne une nouvelle opportunité de visa pour les citoyens haïtiens avec date d'application précise, donc aucune information officielle disponible.",
-      "last_checked": "2026-12-29T17:44:57.234Z",
+      "last_checked": "2026-12-29T23:10:30.029Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -48,8 +48,8 @@
       "confidence": 0.99,
       "evidence_url": null,
       "quote": null,
-      "summary": "Aucune source officielle ou récente ne confirme l'existence de vols directs ou avec escales entre Haïti et le Brésil.",
-      "last_checked": "2026-12-29T17:45:04.287Z",
+      "summary": "Aucune source officielle ou récente ne confirme l'existence de vols directs ou avec escales entre Haïti et le Brésil, aucune information disponible dans les résultats fournis.",
+      "last_checked": "2026-12-29T23:10:37.140Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     }
