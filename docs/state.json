@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:32:52.342Z",
+  "updated_at": "2027-01-02T15:08:15.262Z",
   "watches": {
     "natcash-api": {
       "id": "natcash-api",
@@ -10,7 +10,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucune page officielle, documentation ou annonce concernant une API publique pour Natcash/Unibank n'a été trouvée dans les résultats de recherche ou les sources surveillées.",
-      "last_checked": "2027-01-02T07:32:19.492Z",
+      "last_checked": "2027-01-02T15:07:42.340Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -23,7 +23,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucun portail ou annonce officielle de visa en ligne/e‑visa pour les Haïtiens n’est présent sur le site du ministère dominicain des Affaires étrangères, et aucune source fiable ne le mentionne.",
-      "last_checked": "2027-01-02T07:32:25.209Z",
+      "last_checked": "2027-01-02T15:07:47.997Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -35,8 +35,8 @@
       "confidence": 0.98,
       "evidence_url": null,
       "quote": null,
-      "summary": "Aucun résultat concret ni extrait indiquant une nouvelle opportunité de visa pour les Haïtiens avec date d'application n'a été trouvé sur les sources officielles fournies.",
-      "last_checked": "2027-01-02T07:32:45.450Z",
+      "summary": "Aucun résultat concret ni extrait montrant une nouvelle opportunité de visa pour les Haïtiens avec date d'application n'a été identifié sur les sources officielles fournies.",
+      "last_checked": "2027-01-02T15:08:08.259Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     },
@@ -49,7 +49,7 @@
       "evidence_url": null,
       "quote": null,
       "summary": "Aucune source officielle ou récente ne confirme l'existence de vols directs ou avec escales entre Haïti et le Brésil.",
-      "last_checked": "2027-01-02T07:32:52.342Z",
+      "last_checked": "2027-01-02T15:08:15.262Z",
       "first_found_at": null,
       "search_provider": "duckduckgo"
     }
